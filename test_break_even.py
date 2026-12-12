@@ -1,6 +1,7 @@
 from decimal import Decimal
 from unittest import TestCase
-from ledger import basket, break_even_trip_for_b, compare
+from ledger import basket, compare
+from transport_threshold import break_even_trip_for_b
 
 class TestBreakEven(TestCase):
     def test_manual_example(self):

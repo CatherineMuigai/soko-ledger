@@ -2,7 +2,8 @@
 import csv
 from pathlib import Path
 import streamlit as st
-from ledger import PRODUCTS, basket, compare, historical, per_kg, break_even_trip_for_b
+from ledger import PRODUCTS, basket, compare, historical, per_kg
+from transport_threshold import break_even_trip_for_b
 
 st.set_page_config(page_title="Soko Ledger", page_icon="🧺", layout="wide")
 st.caption("SOKO LEDGER  /  KENYA MARKET BASKET")
