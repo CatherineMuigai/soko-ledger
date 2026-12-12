@@ -1,10 +1,12 @@
 # Soko Ledger
 
+[Open the live demo](https://cate-soko-ledger.streamlit.app/)
+
 Which market costs less after the trip? Soko Ledger compares the same stock basket using market prices, quantities and a round-trip estimate. It shows the numbers behind the recommendation and refuses to rank incomplete baskets.
 
 ## Run on Windows
 
-1. Extract the ZIP and open a terminal in the extracted soko-ledger folder.
+1. Clone or download this repository and open a terminal in the `soko-ledger` folder.
 2. Use Python 3.12: `py -3.12 -m pip install -r requirements.txt`.
 3. Start the app: `py -3.12 -m streamlit run streamlit_app.py`.
 4. Open the local address the terminal prints. The app needs no account or key. After dependencies are installed it can run offline.
