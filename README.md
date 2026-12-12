@@ -16,7 +16,7 @@ On Linux or Mac, use the equivalent Python 3.12 interpreter. Run the test suite 
 ## Try two paths
 
 - Historical snapshot: use December 2025 retail (default). The two default markets have quotes for both starter items. Inspect the evidence for the original package size, price and observation date.
-- My quotes: add 2 kg of potatoes. With the fictional starter quotes, Market A initially costs KSh 86 less. Set Market B’s trip to KSh 100 and Market B costs KSh 34 less. Set Market B’s maize quote to 0 and the app stops ranking because that quote is missing.
+- My quotes: add 2 kg of potatoes. With the fictional starter quotes, Market A initially costs KSh 86 less. The break-even panel shows that B ties at a KSh 134 round trip. Set Market B’s trip to KSh 100 and Market B costs KSh 34 less. Set Market B’s maize quote to 0 and the app stops ranking because that quote is missing.
 
 ## Source and limits
 

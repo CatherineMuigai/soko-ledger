@@ -67,3 +67,13 @@ def historical(rows, market, month, price_type, product):
               (r["market"], r["month"], r["price_type"], r["product"]) ==
               (market, month, price_type, product)]
     return median(series) if series else None
+
+
+def break_even_trip_for_b(a: Basket, b: Basket) -> Decimal | None:
+    """Return the trip cost at which B ties A, or None for an incomplete basket.
+
+    A negative result means B's stock alone costs more than A's total.
+    """
+    if a.total is None or b.subtotal is None:
+        return None
+    return money(a.total - b.subtotal)

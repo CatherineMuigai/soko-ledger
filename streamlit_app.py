@@ -2,7 +2,7 @@
 import csv
 from pathlib import Path
 import streamlit as st
-from ledger import PRODUCTS, basket, compare, historical, per_kg
+from ledger import PRODUCTS, basket, compare, historical, per_kg, break_even_trip_for_b
 
 st.set_page_config(page_title="Soko Ledger", page_icon="🧺", layout="wide")
 st.caption("SOKO LEDGER  /  KENYA MARKET BASKET")
@@ -89,6 +89,16 @@ with right:
         st.success(f"{names[idx]} costs KSh {decision['saving']:,.2f} less including transport.")
         if decision["flipped"]:
             st.caption("The market with the cheaper basket lost once the trip was included.")
+    threshold = break_even_trip_for_b(*result)
+    if threshold is not None:
+        with st.expander("What would make Market B cheaper?"):
+            if threshold < 0:
+                st.write(f"{names[1]} would still cost more even with a free trip. Its stock alone costs KSh {-threshold:,.2f} more than {names[0]}'s total.")
+            elif threshold == 0:
+                st.write(f"{names[1]} would tie only with a free trip. Any positive trip cost makes it more expensive.")
+            else:
+                st.write(f"{names[1]} ties at a round-trip cost of KSh {threshold:,.2f}. Below that, {names[1]} is cheaper. Above it, {names[0]} is cheaper.")
+            st.caption(f"Same basket and prices, with {names[0]}'s trip held fixed.")
     display=[]
     for name,b in zip(names,result):
         fmt=lambda n:f"KSh {n:,.2f}" if n is not None else "Not comparable"
