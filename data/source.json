@@ -1,0 +1,50 @@
+{
+  "source": "https://data.humdata.org/dataset/wfp-food-prices-for-kenya",
+  "provider": "World Food Programme via HDX",
+  "upstream_license": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+  "mirror": "https://huggingface.co/datasets/electricsheepafrica/africa-wfp-food-prices-for-kenya",
+  "mirror_revision": "9aa29614c626c5dd9e01f3db423f7b6f41d76fb6",
+  "source_format": "parquet",
+  "files": [
+    {
+      "name": "train-00000-of-00001.parquet",
+      "sha256": "791f1d8e61d41d4467a7bdff2e0c277cf4919e6104caf0b61fe4da1af3240de2"
+    },
+    {
+      "name": "test-00000-of-00001.parquet",
+      "sha256": "474677bc25403c4e04bd06de48536ea6a6000539ce890e35d6c1c5969587084e"
+    }
+  ],
+  "input_rows": 17814,
+  "exact_duplicates_removed": 0,
+  "retained_rows": 775,
+  "months": [
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02"
+  ],
+  "markets": 176,
+  "csv_sha256": "02717e7fd1ef34540e2a33a6f791c20327c1b65737cecf6de15293459c05ef77"
+}

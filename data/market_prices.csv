@@ -1,0 +1,776 @@
+month,market,market_id,price_type,product,source_commodity,source_date,source_unit,source_price_kes,kes_per_kg
+2024-01,Kangemi (Nairobi),4626,Wholesale,Maize,"Maize (white, dry)",2024-01-15,90 KG,4203.0,46.7
+2024-01,Kangemi (Nairobi),4626,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-01-15,50 KG,3000.0,60.0
+2024-01,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2024-01-15,90 KG,4590.0,51.0
+2024-01,Wakulima (Nakuru),5669,Wholesale,Maize,"Maize (white, dry)",2024-01-15,90 KG,4100.14,45.55711111111111111111111111
+2024-01,Wakulima (Nakuru),5669,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-01-15,50 KG,3140.0,62.8
+2024-02,Eldoret town (Uasin Gishu),185,Wholesale,Maize,"Maize (white, dry)",2024-02-15,90 KG,4050.0,45.0
+2024-02,Eldoret town (Uasin Gishu),185,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-02-15,50 KG,2315.0,46.3
+2024-02,Kaanwa (Tharaka Nithi),5668,Wholesale,Maize,"Maize (white, dry)",2024-02-15,90 KG,2250.0,25.0
+2024-02,Karatina (Nyeri),5670,Wholesale,Maize,"Maize (white, dry)",2024-02-15,90 KG,3200.4,35.56
+2024-02,Wakulima (Nairobi),5698,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-02-15,50 KG,4000.0,80.0
+2024-02,Wakulima (Nakuru),5669,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-02-15,50 KG,3790.0,75.8
+2024-03,Alango Arba,10354,Retail,Beans,Beans,2024-03-15,KG,200.0,200.0
+2024-03,Alemsekon,10457,Retail,Beans,Beans,2024-03-15,KG,203.0,203.0
+2024-03,Alemsekon,10457,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,60.0,60.0
+2024-03,Alinjugur,10362,Retail,Beans,Beans,2024-03-15,KG,194.0,194.0
+2024-03,Alinjugur,10362,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,120.0,120.0
+2024-03,Amaya,10504,Retail,Beans,Beans,2024-03-15,KG,153.0,153.0
+2024-03,Amaya,10504,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,85.0,85.0
+2024-03,Aposta,10460,Retail,Beans,Beans,2024-03-15,KG,138.0,138.0
+2024-03,Aposta,10460,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,83.0,83.0
+2024-03,Ashabito,10400,Retail,Beans,Beans,2024-03-15,KG,200.0,200.0
+2024-03,Banissa,10398,Retail,Beans,Beans,2024-03-15,KG,227.0,227.0
+2024-03,Baragoi,10426,Retail,Beans,Beans,2024-03-15,KG,100.0,100.0
+2024-03,Baragoi,10426,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,50.0,50.0
+2024-03,Baraki,10367,Retail,Beans,Beans,2024-03-15,KG,180.0,180.0
+2024-03,Benane,10368,Retail,Beans,Beans,2024-03-15,KG,160.0,160.0
+2024-03,Benane,10368,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,100.0,100.0
+2024-03,Biliqo,10374,Retail,Beans,Beans,2024-03-15,KG,200.0,200.0
+2024-03,Boji,10383,Retail,Beans,Beans,2024-03-15,KG,200.0,200.0
+2024-03,Boka,10440,Retail,Beans,Beans,2024-03-15,KG,176.0,176.0
+2024-03,Boka,10440,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,107.0,107.0
+2024-03,Bulesa Bulesa,10375,Retail,Beans,Beans,2024-03-15,KG,147.0,147.0
+2024-03,Bura,10442,Retail,Beans,Beans,2024-03-15,KG,166.0,166.0
+2024-03,Bute,6650,Retail,Beans,Beans,2024-03-15,KG,174.0,174.0
+2024-03,Charidende,10443,Retail,Beans,Beans,2024-03-15,KG,164.0,164.0
+2024-03,Chemolingot,10505,Retail,Beans,Beans,2024-03-15,KG,196.0,196.0
+2024-03,Dadaab town,3243,Retail,Beans,Beans,2024-03-15,KG,156.0,156.0
+2024-03,Dagahaley (Daadab),3252,Retail,Beans,Beans,2024-03-15,KG,160.0,160.0
+2024-03,Dagahaley (Daadab),3252,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,73.0,73.0
+2024-03,Dertu,10358,Retail,Beans,Beans,2024-03-15,KG,180.0,180.0
+2024-03,Dertu,10358,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,100.0,100.0
+2024-03,Dub Goba,10409,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,50.0,50.0
+2024-03,El Wak,3263,Retail,Beans,Beans,2024-03-15,KG,200.0,200.0
+2024-03,Eldas,6645,Retail,Beans,Beans,2024-03-15,KG,200.0,200.0
+2024-03,Elelea,10459,Retail,Beans,Beans,2024-03-15,KG,185.0,185.0
+2024-03,Eliye Centre,10458,Retail,Beans,Beans,2024-03-15,KG,200.0,200.0
+2024-03,Eliye Centre,10458,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,147.0,147.0
+2024-03,Emali,10509,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,53.0,53.0
+2024-03,Garbatulla,10384,Retail,Beans,Beans,2024-03-15,KG,196.0,196.0
+2024-03,Garissa,1855,Retail,Beans,Beans,2024-03-15,KG,200.0,200.0
+2024-03,Garissa,1855,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,100.0,100.0
+2024-03,Garsen,10448,Retail,Beans,Beans,2024-03-15,KG,179.0,179.0
+2024-03,Griftu,6644,Retail,Beans,Beans,2024-03-15,KG,187.0,187.0
+2024-03,Griftu,6644,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,111.0,111.0
+2024-03,Habaswein,6651,Retail,Beans,Beans,2024-03-15,KG,192.0,192.0
+2024-03,Hadado,6656,Retail,Beans,Beans,2024-03-15,KG,200.0,200.0
+2024-03,Hagadera (Daadab),3254,Retail,Beans,Beans,2024-03-15,KG,147.0,147.0
+2024-03,Hagadera (Daadab),3254,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,68.0,68.0
+2024-03,Hola town,3359,Retail,Beans,Beans,2024-03-15,KG,157.0,157.0
+2024-03,Hola town,3359,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,66.0,66.0
+2024-03,HongKong (Kakuma),3250,Retail,Beans,Beans,2024-03-15,KG,204.0,204.0
+2024-03,IFO (Daadab),3255,Retail,Beans,Beans,2024-03-15,KG,150.0,150.0
+2024-03,IFO (Daadab),3255,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,88.0,88.0
+2024-03,Jarajara,10352,Retail,Beans,Beans,2024-03-15,KG,175.0,175.0
+2024-03,Jarajara,10352,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,100.0,100.0
+2024-03,Kaakelai,10461,Retail,Beans,Beans,2024-03-15,KG,137.0,137.0
+2024-03,Kaeris,10464,Retail,Beans,Beans,2024-03-15,KG,140.0,140.0
+2024-03,Kaeris,10464,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,93.0,93.0
+2024-03,Kaikor,6890,Retail,Beans,Beans,2024-03-15,KG,118.0,118.0
+2024-03,Kakuma 3,3251,Retail,Beans,Beans,2024-03-15,KG,174.0,174.0
+2024-03,Kakuma 4,3249,Retail,Beans,Beans,2024-03-15,KG,188.0,188.0
+2024-03,Kakuma 4,3249,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,84.0,84.0
+2024-03,Kalemgorok,10465,Retail,Beans,Beans,2024-03-15,KG,175.0,175.0
+2024-03,Kalemunyang,6895,Retail,Beans,Beans,2024-03-15,KG,200.0,200.0
+2024-03,Kalemunyang,6895,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,80.0,80.0
+2024-03,Kalobeyei (Village 1),3244,Retail,Beans,Beans,2024-03-15,KG,182.0,182.0
+2024-03,Kalobeyei (Village 2),3246,Retail,Beans,Beans,2024-03-15,KG,196.0,196.0
+2024-03,Kalobeyei (Village 3),3247,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,64.0,64.0
+2024-03,Kalokol,3258,Retail,Beans,Beans,2024-03-15,KG,175.0,175.0
+2024-03,Kalokol,3258,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,75.0,75.0
+2024-03,Karare,10411,Retail,Beans,Beans,2024-03-15,KG,145.0,145.0
+2024-03,Karare,10411,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,83.0,83.0
+2024-03,Karatina (Nyeri),5670,Wholesale,Maize,"Maize (white, dry)",2024-03-15,90 KG,2799.9,31.11
+2024-03,Kargi,6225,Retail,Beans,Beans,2024-03-15,KG,125.0,125.0
+2024-03,Kargi South Horr,10401,Retail,Beans,Beans,2024-03-15,KG,149.0,149.0
+2024-03,Kargi South Horr,10401,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,71.0,71.0
+2024-03,Kataboi,10468,Retail,Beans,Beans,2024-03-15,KG,148.0,148.0
+2024-03,Kataboi,10468,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,92.0,92.0
+2024-03,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2024-03-15,90 KG,2700.0,30.0
+2024-03,Katilia,6898,Retail,Beans,Beans,2024-03-15,KG,195.0,195.0
+2024-03,Kiliwaheri,10399,Retail,Beans,Beans,2024-03-15,KG,200.0,200.0
+2024-03,Kimalel Center,10500,Retail,Beans,Beans,2024-03-15,KG,150.0,150.0
+2024-03,Kipini,10450,Retail,Beans,Beans,2024-03-15,KG,170.0,170.0
+2024-03,Kipsing CENTER,10376,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,67.0,67.0
+2024-03,Kiwanja,10372,Retail,Beans,Beans,2024-03-15,KG,122.0,122.0
+2024-03,Kiwanja,10372,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,85.0,85.0
+2024-03,Kokuro,10469,Retail,Beans,Beans,2024-03-15,KG,200.0,200.0
+2024-03,Kokuro,10469,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,100.0,100.0
+2024-03,Korr,6224,Retail,Beans,Beans,2024-03-15,KG,141.0,141.0
+2024-03,Lagbogol,6655,Retail,Beans,Beans,2024-03-15,KG,188.0,188.0
+2024-03,Lagbogol,6655,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,110.0,110.0
+2024-03,Laisamis Town,6218,Retail,Beans,Beans,2024-03-15,KG,146.0,146.0
+2024-03,Laisamis Town,6218,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,79.0,79.0
+2024-03,Lengusaka,4528,Retail,Beans,Beans,2024-03-15,KG,155.0,155.0
+2024-03,Lesirkan,10428,Retail,Beans,Beans,2024-03-15,KG,160.0,160.0
+2024-03,Letea,6903,Retail,Beans,Beans,2024-03-15,KG,128.0,128.0
+2024-03,Letea,6903,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,67.0,67.0
+2024-03,Liboi,10359,Retail,Beans,Beans,2024-03-15,KG,120.0,120.0
+2024-03,Loboi Center,10502,Retail,Beans,Beans,2024-03-15,KG,147.0,147.0
+2024-03,Lodungokwe,10423,Retail,Beans,Beans,2024-03-15,KG,163.0,163.0
+2024-03,Lodungokwe,10423,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,77.0,77.0
+2024-03,Loglogo,10404,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,91.0,91.0
+2024-03,Lokangae,10489,Retail,Beans,Beans,2024-03-15,KG,156.0,156.0
+2024-03,Lokapel,10490,Retail,Beans,Beans,2024-03-15,KG,197.0,197.0
+2024-03,Lokichar (Turkana),5894,Retail,Beans,Beans,2024-03-15,KG,150.0,150.0
+2024-03,Lokichoggio,6891,Retail,Beans,Beans,2024-03-15,KG,133.0,133.0
+2024-03,Lokichoggio,6891,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,50.0,50.0
+2024-03,Lokiriama,6893,Retail,Beans,Beans,2024-03-15,KG,150.0,150.0
+2024-03,Lokiriama,6893,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,100.0,100.0
+2024-03,Lokitaung,6902,Retail,Beans,Beans,2024-03-15,KG,127.0,127.0
+2024-03,Lokitaung,6902,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,107.0,107.0
+2024-03,Lokori,6897,Retail,Beans,Beans,2024-03-15,KG,160.0,160.0
+2024-03,Lokori,6897,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,88.0,88.0
+2024-03,Lokwii,10491,Retail,Beans,Beans,2024-03-15,KG,168.0,168.0
+2024-03,Lolkunono,10434,Retail,Beans,Beans,2024-03-15,KG,180.0,180.0
+2024-03,Lolupe,10492,Retail,Beans,Beans,2024-03-15,KG,170.0,170.0
+2024-03,Lolupe,10492,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,93.0,93.0
+2024-03,Loosuk,4532,Retail,Beans,Beans,2024-03-15,KG,190.0,190.0
+2024-03,Lopur,10493,Retail,Beans,Beans,2024-03-15,KG,160.0,160.0
+2024-03,Lopur,10493,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,90.0,90.0
+2024-03,Lotubae,10494,Retail,Beans,Beans,2024-03-15,KG,153.0,153.0
+2024-03,Lotubae,10494,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,88.0,88.0
+2024-03,Lowarengak,6888,Retail,Beans,Beans,2024-03-15,KG,100.0,100.0
+2024-03,Loyangalani,6226,Retail,Beans,Beans,2024-03-15,KG,151.0,151.0
+2024-03,Lpus,4525,Retail,Beans,Beans,2024-03-15,KG,160.0,160.0
+2024-03,Lpus,4525,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,65.0,65.0
+2024-03,Maalamin,10370,Retail,Beans,Beans,2024-03-15,KG,180.0,180.0
+2024-03,Maalamin,10370,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,100.0,100.0
+2024-03,Makere,10445,Retail,Beans,Beans,2024-03-15,KG,145.0,145.0
+2024-03,Malka GALLA,10377,Retail,Beans,Beans,2024-03-15,KG,189.0,189.0
+2024-03,Malkadaka,10386,Retail,Beans,Beans,2024-03-15,KG,195.0,195.0
+2024-03,Mandera,189,Retail,Beans,Beans,2024-03-15,KG,240.0,240.0
+2024-03,Mandera town,3357,Retail,Beans,Beans,2024-03-15,KG,185.0,185.0
+2024-03,Mandera town,3357,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,100.0,100.0
+2024-03,Maralal,4533,Retail,Beans,Beans,2024-03-15,KG,175.0,175.0
+2024-03,Marsabit,190,Retail,Beans,Beans,2024-03-15,KG,150.0,150.0
+2024-03,Marsabit,190,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,57.0,57.0
+2024-03,Merille Town,6220,Retail,Beans,Beans,2024-03-15,KG,141.0,141.0
+2024-03,Merille Town,6220,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,79.0,79.0
+2024-03,Modogashe,10371,Retail,Beans,Beans,2024-03-15,KG,140.0,140.0
+2024-03,Mogadishu (Kakuma),3245,Retail,Beans,Beans,2024-03-15,KG,194.0,194.0
+2024-03,Mogadishu (Kakuma),3245,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,79.0,79.0
+2024-03,Morulem,10495,Retail,Beans,Beans,2024-03-15,KG,164.0,164.0
+2024-03,Mtito Andei,10508,Retail,Beans,Beans,2024-03-15,KG,154.0,154.0
+2024-03,Naakalei,6899,Retail,Beans,Beans,2024-03-15,KG,188.0,188.0
+2024-03,Naakalei,6899,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,100.0,100.0
+2024-03,Naduat,10496,Retail,Beans,Beans,2024-03-15,KG,188.0,188.0
+2024-03,Naduat,10496,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,102.0,102.0
+2024-03,Nakinomet,10497,Retail,Beans,Beans,2024-03-15,KG,160.0,160.0
+2024-03,Nakukulas,6896,Retail,Beans,Beans,2024-03-15,KG,178.0,178.0
+2024-03,Namoruputh,10453,Retail,Beans,Beans,2024-03-15,KG,200.0,200.0
+2024-03,Namoruputh,10453,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,100.0,100.0
+2024-03,Nanigi,10361,Retail,Beans,Beans,2024-03-15,KG,150.0,150.0
+2024-03,Nanigi,10361,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,115.0,115.0
+2024-03,Napak,10498,Retail,Beans,Beans,2024-03-15,KG,157.0,157.0
+2024-03,Ngilai,10417,Retail,Beans,Beans,2024-03-15,KG,160.0,160.0
+2024-03,Ngilai,10417,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,75.0,75.0
+2024-03,Nginyang,10506,Retail,Beans,Beans,2024-03-15,KG,240.0,240.0
+2024-03,Nginyang,10506,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,80.0,80.0
+2024-03,Ngurunit,10402,Retail,Beans,Beans,2024-03-15,KG,151.0,151.0
+2024-03,Oldonyiro,10380,Retail,Beans,Beans,2024-03-15,KG,135.0,135.0
+2024-03,Oldonyiro,10380,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,67.0,67.0
+2024-03,Porro,10435,Retail,Beans,Beans,2024-03-15,KG,200.0,200.0
+2024-03,Rhamu,3266,Retail,Beans,Beans,2024-03-15,KG,185.0,185.0
+2024-03,Saka Town,10353,Retail,Beans,Beans,2024-03-15,KG,147.0,147.0
+2024-03,Sericho Center,10387,Retail,Beans,Beans,2024-03-15,KG,200.0,200.0
+2024-03,Shanta Abak,10369,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,100.0,100.0
+2024-03,Shauri Yako,4244,Retail,Beans,Beans,2024-03-15,KG,150.0,150.0
+2024-03,Shauri Yako,4244,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,67.0,67.0
+2024-03,Songa,10410,Retail,Beans,Beans,2024-03-15,KG,137.0,137.0
+2024-03,Songa,10410,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,67.0,67.0
+2024-03,Suguta,4535,Retail,Beans,Beans,2024-03-15,KG,200.0,200.0
+2024-03,Suguta,4535,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,60.0,60.0
+2024-03,Takaba (Mandera),3267,Retail,Beans,Beans,2024-03-15,KG,200.0,200.0
+2024-03,Tarasaa,10451,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,50.0,50.0
+2024-03,Tarbaj,6647,Retail,Beans,Beans,2024-03-15,KG,193.0,193.0
+2024-03,Tarbaj,6647,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,125.0,125.0
+2024-03,Wakulima (Nairobi),5698,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-03-15,50 KG,2000.0,40.0
+2024-03,Wakulima (Nakuru),5669,Wholesale,Maize,"Maize (white, dry)",2024-03-15,90 KG,3587.0,39.85555555555555555555555556
+2024-03,Wakulima (Nakuru),5669,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-03-15,50 KG,4728.0,94.56
+2024-03,Wamba,4536,Retail,Beans,Beans,2024-03-15,KG,157.0,157.0
+2024-03,Wamba,4536,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,70.0,70.0
+2024-03,Wayu,10447,Retail,Beans,Beans,2024-03-15,KG,136.0,136.0
+2024-03,Wayu,10447,Retail,Maize,"Maize (white, dry)",2024-03-15,KG,70.0,70.0
+2024-04,Kangemi (Nairobi),4626,Wholesale,Maize,"Maize (white, dry)",2024-04-15,90 KG,4680.0,52.0
+2024-04,Kangemi (Nairobi),4626,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-04-15,50 KG,2750.0,55.0
+2024-04,Karatina (Nyeri),5670,Wholesale,Maize,"Maize (white, dry)",2024-04-15,90 KG,2700.0,30.0
+2024-04,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2024-04-15,90 KG,2700.0,30.0
+2024-04,Wakulima (Nairobi),5698,Wholesale,Maize,"Maize (white, dry)",2024-04-15,90 KG,3870.0,43.0
+2024-04,Wakulima (Nakuru),5669,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-04-15,50 KG,5384.0,107.68
+2024-05,Kangemi (Nairobi),4626,Wholesale,Maize,"Maize (white, dry)",2024-05-15,90 KG,3658.0,40.64444444444444444444444444
+2024-05,Kangemi (Nairobi),4626,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-05-15,50 KG,2986.0,59.72
+2024-05,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2024-05-15,90 KG,2700.0,30.0
+2024-05,Wakulima (Nairobi),5698,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-05-15,50 KG,2327.0,46.54
+2024-06,Alango Arba,10354,Retail,Beans,Beans,2024-06-15,KG,200.0,200.0
+2024-06,Alemsekon,10457,Retail,Beans,Beans,2024-06-15,KG,188.0,188.0
+2024-06,Alemsekon,10457,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,86.0,86.0
+2024-06,Alinjugur,10362,Retail,Beans,Beans,2024-06-15,KG,192.0,192.0
+2024-06,Alinjugur,10362,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,125.0,125.0
+2024-06,Aposta,10460,Retail,Beans,Beans,2024-06-15,KG,178.0,178.0
+2024-06,Bangale,10438,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,70.0,70.0
+2024-06,Baragoi,10426,Retail,Beans,Beans,2024-06-15,KG,112.0,112.0
+2024-06,Baraki,10367,Retail,Beans,Beans,2024-06-15,KG,165.0,165.0
+2024-06,Benane,10368,Retail,Beans,Beans,2024-06-15,KG,127.0,127.0
+2024-06,Benane,10368,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,97.0,97.0
+2024-06,Bilbil,10439,Retail,Beans,Beans,2024-06-15,KG,196.0,196.0
+2024-06,Biliqo,10374,Retail,Beans,Beans,2024-06-15,KG,120.0,120.0
+2024-06,Boji,10383,Retail,Beans,Beans,2024-06-15,KG,170.0,170.0
+2024-06,Boka,10440,Retail,Beans,Beans,2024-06-15,KG,170.0,170.0
+2024-06,Boka,10440,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,75.0,75.0
+2024-06,Bulesa Bulesa,10375,Retail,Beans,Beans,2024-06-15,KG,144.0,144.0
+2024-06,Bura,10442,Retail,Beans,Beans,2024-06-15,KG,162.0,162.0
+2024-06,Bura,10442,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,50.0,50.0
+2024-06,Bute,6650,Retail,Beans,Beans,2024-06-15,KG,160.0,160.0
+2024-06,Bute,6650,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,87.0,87.0
+2024-06,Charidende,10443,Retail,Beans,Beans,2024-06-15,KG,183.0,183.0
+2024-06,Dadaab town,3243,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,100.0,100.0
+2024-06,Dagahaley (Daadab),3252,Retail,Beans,Beans,2024-06-15,KG,141.0,141.0
+2024-06,Dagahaley (Daadab),3252,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,62.0,62.0
+2024-06,Damajale,10355,Retail,Beans,Beans,2024-06-15,KG,150.0,150.0
+2024-06,Dertu,10358,Retail,Beans,Beans,2024-06-15,KG,168.0,168.0
+2024-06,Dertu,10358,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,70.0,70.0
+2024-06,Dirib,10408,Retail,Beans,Beans,2024-06-15,KG,100.0,100.0
+2024-06,Dub Goba,10409,Retail,Beans,Beans,2024-06-15,KG,123.0,123.0
+2024-06,El Wak,3263,Retail,Beans,Beans,2024-06-15,KG,157.0,157.0
+2024-06,Eldas,6645,Retail,Beans,Beans,2024-06-15,KG,163.0,163.0
+2024-06,Eldas,6645,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,100.0,100.0
+2024-06,Eldoret town (Uasin Gishu),185,Wholesale,Maize,"Maize (white, dry)",2024-06-15,90 KG,3960.0,44.0
+2024-06,Eldoret town (Uasin Gishu),185,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-06-15,50 KG,2429.0,48.58
+2024-06,Elelea,10459,Retail,Beans,Beans,2024-06-15,KG,176.5,176.5
+2024-06,Elelea,10459,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,86.0,86.0
+2024-06,Eliye Centre,10458,Retail,Beans,Beans,2024-06-15,KG,167.0,167.0
+2024-06,Eliye Centre,10458,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,90.0,90.0
+2024-06,Garbatulla,10384,Retail,Beans,Beans,2024-06-15,KG,155.0,155.0
+2024-06,Garissa,1855,Retail,Beans,Beans,2024-06-15,KG,200.0,200.0
+2024-06,Garissa,1855,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,125.0,125.0
+2024-06,Garsen,10448,Retail,Beans,Beans,2024-06-15,KG,160.0,160.0
+2024-06,Griftu,6644,Retail,Beans,Beans,2024-06-15,KG,156.0,156.0
+2024-06,Habaswein,6651,Retail,Beans,Beans,2024-06-15,KG,150.0,150.0
+2024-06,Hadado,6656,Retail,Beans,Beans,2024-06-15,KG,183.0,183.0
+2024-06,Hadado,6656,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,100.0,100.0
+2024-06,Hagadera (Daadab),3254,Retail,Beans,Beans,2024-06-15,KG,133.0,133.0
+2024-06,Hagadera (Daadab),3254,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,68.0,68.0
+2024-06,Hola town,3359,Retail,Beans,Beans,2024-06-15,KG,157.0,157.0
+2024-06,Hola town,3359,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,67.0,67.0
+2024-06,HongKong (Kakuma),3250,Retail,Beans,Beans,2024-06-15,KG,163.0,163.0
+2024-06,HongKong (Kakuma),3250,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,50.0,50.0
+2024-06,IFO (Daadab),3255,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,71.0,71.0
+2024-06,Iresaboru Centre,10385,Retail,Beans,Beans,2024-06-15,KG,200.0,200.0
+2024-06,Jarajara,10352,Retail,Beans,Beans,2024-06-15,KG,178.0,178.0
+2024-06,Jarajara,10352,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,70.0,70.0
+2024-06,Kaakelai,10461,Retail,Beans,Beans,2024-06-15,KG,140.0,140.0
+2024-06,Kaeris,10464,Retail,Beans,Beans,2024-06-15,KG,129.0,129.0
+2024-06,Kaikor,6890,Retail,Beans,Beans,2024-06-15,KG,160.0,160.0
+2024-06,Kaikor,6890,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,100.0,100.0
+2024-06,Kakuma 2,3248,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,65.0,65.0
+2024-06,Kakuma 3,3251,Retail,Beans,Beans,2024-06-15,KG,161.0,161.0
+2024-06,Kakuma 3,3251,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,75.0,75.0
+2024-06,Kakuma 4,3249,Retail,Beans,Beans,2024-06-15,KG,161.5,161.5
+2024-06,Kakuma 4,3249,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,55.0,55.0
+2024-06,Kalemgorok,10465,Retail,Beans,Beans,2024-06-15,KG,141.0,141.0
+2024-06,Kalemgorok,10465,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,83.0,83.0
+2024-06,Kalemunyang,6895,Retail,Beans,Beans,2024-06-15,KG,163.0,163.0
+2024-06,Kalemunyang,6895,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,80.0,80.0
+2024-06,Kaleng,6887,Retail,Beans,Beans,2024-06-15,KG,143.0,143.0
+2024-06,Kalobeyei (Village 1),3244,Retail,Beans,Beans,2024-06-15,KG,160.0,160.0
+2024-06,Kalobeyei (Village 1),3244,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,50.0,50.0
+2024-06,Kalobeyei (Village 2),3246,Retail,Beans,Beans,2024-06-15,KG,147.0,147.0
+2024-06,Kalobeyei (Village 2),3246,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,60.0,60.0
+2024-06,Kalobeyei (Village 3),3247,Retail,Beans,Beans,2024-06-15,KG,150.0,150.0
+2024-06,Kalobeyei (Village 3),3247,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,57.0,57.0
+2024-06,Kalokol,3258,Retail,Beans,Beans,2024-06-15,KG,134.0,134.0
+2024-06,Karare,10411,Retail,Beans,Beans,2024-06-15,KG,123.0,123.0
+2024-06,Karatina (Nyeri),5670,Wholesale,Maize,"Maize (white, dry)",2024-06-15,90 KG,4000.0,44.44444444444444444444444444
+2024-06,Kargi,6225,Retail,Beans,Beans,2024-06-15,KG,134.0,134.0
+2024-06,Kargi,6225,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,64.0,64.0
+2024-06,Kargi South Horr,10401,Retail,Beans,Beans,2024-06-15,KG,136.5,136.5
+2024-06,Kargi South Horr,10401,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,65.0,65.0
+2024-06,Kataboi,10468,Retail,Beans,Beans,2024-06-15,KG,177.0,177.0
+2024-06,Kataboi,10468,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,96.0,96.0
+2024-06,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2024-06-15,90 KG,2700.0,30.0
+2024-06,Katilia,6898,Retail,Beans,Beans,2024-06-15,KG,146.0,146.0
+2024-06,Katilia,6898,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,89.0,89.0
+2024-06,Kipini,10450,Retail,Beans,Beans,2024-06-15,KG,140.0,140.0
+2024-06,Kipsing CENTER,10376,Retail,Beans,Beans,2024-06-15,KG,127.0,127.0
+2024-06,Kiwanja,10372,Retail,Beans,Beans,2024-06-15,KG,104.0,104.0
+2024-06,Korr,6224,Retail,Beans,Beans,2024-06-15,KG,145.0,145.0
+2024-06,Korr,6224,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,85.0,85.0
+2024-06,Laisamis Town,6218,Retail,Beans,Beans,2024-06-15,KG,139.0,139.0
+2024-06,Laisamis Town,6218,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,85.0,85.0
+2024-06,Lesirkan,10428,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,58.0,58.0
+2024-06,Letea,6903,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,85.0,85.0
+2024-06,Liboi,10359,Retail,Beans,Beans,2024-06-15,KG,200.0,200.0
+2024-06,Liboi,10359,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,127.0,127.0
+2024-06,Lodungokwe,10423,Retail,Beans,Beans,2024-06-15,KG,150.0,150.0
+2024-06,Loglogo,10404,Retail,Beans,Beans,2024-06-15,KG,125.0,125.0
+2024-06,Lokangae,10489,Retail,Beans,Beans,2024-06-15,KG,162.0,162.0
+2024-06,Lokapel,10490,Retail,Beans,Beans,2024-06-15,KG,207.0,207.0
+2024-06,Lokapel,10490,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,101.0,101.0
+2024-06,Lokichar (Turkana),5894,Retail,Beans,Beans,2024-06-15,KG,170.0,170.0
+2024-06,Lokichar (Turkana),5894,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,115.0,115.0
+2024-06,Lokichoggio,6891,Retail,Beans,Beans,2024-06-15,KG,153.0,153.0
+2024-06,Lokichoggio,6891,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,104.0,104.0
+2024-06,Lokitaung,6902,Retail,Beans,Beans,2024-06-15,KG,100.0,100.0
+2024-06,Lokitaung,6902,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,80.0,80.0
+2024-06,Lokori,6897,Retail,Beans,Beans,2024-06-15,KG,143.0,143.0
+2024-06,Lokori,6897,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,96.0,96.0
+2024-06,Lokwii,10491,Retail,Beans,Beans,2024-06-15,KG,149.0,149.0
+2024-06,Lolkuniyani,4531,Retail,Beans,Beans,2024-06-15,KG,144.0,144.0
+2024-06,Lolkunono,10434,Retail,Beans,Beans,2024-06-15,KG,140.0,140.0
+2024-06,Lolupe,10492,Retail,Beans,Beans,2024-06-15,KG,147.0,147.0
+2024-06,Lolupe,10492,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,80.0,80.0
+2024-06,Loosuk,4532,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,58.0,58.0
+2024-06,Lopur,10493,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,100.0,100.0
+2024-06,Lorugum,6894,Retail,Beans,Beans,2024-06-15,KG,151.5,151.5
+2024-06,Lotubae,10494,Retail,Beans,Beans,2024-06-15,KG,165.0,165.0
+2024-06,Lotubae,10494,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,95.0,95.0
+2024-06,Loturerei,10456,Retail,Beans,Beans,2024-06-15,KG,151.0,151.0
+2024-06,Loturerei,10456,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,80.0,80.0
+2024-06,Loyangalani,6226,Retail,Beans,Beans,2024-06-15,KG,160.0,160.0
+2024-06,Loyangalani,6226,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,79.0,79.0
+2024-06,Lpus,4525,Retail,Beans,Beans,2024-06-15,KG,162.0,162.0
+2024-06,Maalamin,10370,Retail,Beans,Beans,2024-06-15,KG,143.0,143.0
+2024-06,Maalamin,10370,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,103.0,103.0
+2024-06,Makere,10445,Retail,Beans,Beans,2024-06-15,KG,160.0,160.0
+2024-06,Malka GALLA,10377,Retail,Beans,Beans,2024-06-15,KG,193.0,193.0
+2024-06,Maralal,4533,Retail,Beans,Beans,2024-06-15,KG,124.0,124.0
+2024-06,Marsabit,190,Retail,Beans,Beans,2024-06-15,KG,100.0,100.0
+2024-06,Merille Town,6220,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,72.0,72.0
+2024-06,Merti CENTER,10378,Retail,Beans,Beans,2024-06-15,KG,210.0,210.0
+2024-06,Modogashe,10371,Retail,Beans,Beans,2024-06-15,KG,161.5,161.5
+2024-06,Modogashe,10371,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,98.0,98.0
+2024-06,Mogadishu (Kakuma),3245,Retail,Beans,Beans,2024-06-15,KG,147.0,147.0
+2024-06,Mogadishu (Kakuma),3245,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,66.0,66.0
+2024-06,Morulem,10495,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,100.0,100.0
+2024-06,Naakalei,6899,Retail,Beans,Beans,2024-06-15,KG,190.0,190.0
+2024-06,Naakalei,6899,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,75.0,75.0
+2024-06,Naduat,10496,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,93.0,93.0
+2024-06,Nakinomet,10497,Retail,Beans,Beans,2024-06-15,KG,144.0,144.0
+2024-06,Nakukulas,6896,Retail,Beans,Beans,2024-06-15,KG,154.0,154.0
+2024-06,Nakukulas,6896,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,89.0,89.0
+2024-06,Namoruputh,10453,Retail,Beans,Beans,2024-06-15,KG,163.0,163.0
+2024-06,Nanigi,10361,Retail,Beans,Beans,2024-06-15,KG,160.0,160.0
+2024-06,Nanigi,10361,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,70.0,70.0
+2024-06,Napak,10498,Retail,Beans,Beans,2024-06-15,KG,142.0,142.0
+2024-06,Napak,10498,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,97.0,97.0
+2024-06,Ngaremara,10379,Retail,Beans,Beans,2024-06-15,KG,117.0,117.0
+2024-06,Ngaremara,10379,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,80.0,80.0
+2024-06,Ngilai,10417,Retail,Beans,Beans,2024-06-15,KG,165.0,165.0
+2024-06,Ngilai,10417,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,80.0,80.0
+2024-06,Ngurunit,10402,Retail,Beans,Beans,2024-06-15,KG,146.5,146.5
+2024-06,Oldonyiro,10380,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,50.0,50.0
+2024-06,Porro,10435,Retail,Beans,Beans,2024-06-15,KG,168.0,168.0
+2024-06,Porro,10435,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,58.0,58.0
+2024-06,Saka Town,10353,Retail,Beans,Beans,2024-06-15,KG,157.0,157.0
+2024-06,Saretho,10357,Retail,Beans,Beans,2024-06-15,KG,201.0,201.0
+2024-06,Sericho Center,10387,Retail,Beans,Beans,2024-06-15,KG,173.0,173.0
+2024-06,Shanta Abak,10369,Retail,Beans,Beans,2024-06-15,KG,170.0,170.0
+2024-06,Shanta Abak,10369,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,70.0,70.0
+2024-06,Shauri Yako,4244,Retail,Beans,Beans,2024-06-15,KG,127.0,127.0
+2024-06,Shauri Yako,4244,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,57.0,57.0
+2024-06,Songa,10410,Retail,Beans,Beans,2024-06-15,KG,150.0,150.0
+2024-06,Songa,10410,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,50.0,50.0
+2024-06,Suguta,4535,Retail,Beans,Beans,2024-06-15,KG,133.0,133.0
+2024-06,Tarasaa,10451,Retail,Beans,Beans,2024-06-15,KG,160.0,160.0
+2024-06,Tarbaj,6647,Retail,Beans,Beans,2024-06-15,KG,147.0,147.0
+2024-06,Tarbaj,6647,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,108.0,108.0
+2024-06,Turkwel Centre,10454,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,68.0,68.0
+2024-06,Urum,10455,Retail,Beans,Beans,2024-06-15,KG,159.0,159.0
+2024-06,Urum,10455,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,109.0,109.0
+2024-06,Wakulima (Nakuru),5669,Wholesale,Maize,"Maize (white, dry)",2024-06-15,90 KG,3409.0,37.87777777777777777777777778
+2024-06,Wamba,4536,Retail,Beans,Beans,2024-06-15,KG,137.0,137.0
+2024-06,Wamba,4536,Retail,Maize,"Maize (white, dry)",2024-06-15,KG,60.0,60.0
+2024-07,Eldoret town (Uasin Gishu),185,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-07-15,50 KG,3125.0,62.5
+2024-07,Kangemi (Nairobi),4626,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-07-15,50 KG,2500.0,50.0
+2024-07,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2024-07-15,90 KG,3150.0,35.0
+2024-07,Wakulima (Nairobi),5698,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-07-15,50 KG,2322.0,46.44
+2024-08,Eldoret town (Uasin Gishu),185,Wholesale,Maize,"Maize (white, dry)",2024-08-15,90 KG,3787.0,42.07777777777777777777777778
+2024-08,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2024-08-15,90 KG,3150.0,35.0
+2024-08,Wakulima (Nairobi),5698,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-08-15,50 KG,2586.0,51.72
+2024-09,Alango Arba,10354,Retail,Beans,Beans,2024-09-15,KG,190.0,190.0
+2024-09,Alemsekon,10457,Retail,Beans,Beans,2024-09-15,KG,164.0,164.0
+2024-09,Alemsekon,10457,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,92.0,92.0
+2024-09,Alinjugur,10362,Retail,Beans,Beans,2024-09-15,KG,196.0,196.0
+2024-09,Alungu,10393,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,80.0,80.0
+2024-09,Aposta,10460,Retail,Beans,Beans,2024-09-15,KG,140.0,140.0
+2024-09,Aposta,10460,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,104.0,104.0
+2024-09,Archers Post,10421,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,50.0,50.0
+2024-09,Bangale,10438,Retail,Beans,Beans,2024-09-15,KG,156.0,156.0
+2024-09,Baragoi,10426,Retail,Beans,Beans,2024-09-15,KG,91.0,91.0
+2024-09,Baragoi,10426,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,45.0,45.0
+2024-09,Baraki,10367,Retail,Beans,Beans,2024-09-15,KG,168.0,168.0
+2024-09,Benane,10368,Retail,Beans,Beans,2024-09-15,KG,177.0,177.0
+2024-09,Benane,10368,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,110.0,110.0
+2024-09,Boji,10383,Retail,Beans,Beans,2024-09-15,KG,170.0,170.0
+2024-09,Boji,10383,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,80.0,80.0
+2024-09,Boka,10440,Retail,Beans,Beans,2024-09-15,KG,164.0,164.0
+2024-09,Boka,10440,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,80.0,80.0
+2024-09,Bulesa Bulesa,10375,Retail,Beans,Beans,2024-09-15,KG,140.0,140.0
+2024-09,Bulesa Bulesa,10375,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,105.0,105.0
+2024-09,Bura,10442,Retail,Beans,Beans,2024-09-15,KG,140.0,140.0
+2024-09,Bura,10442,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,80.0,80.0
+2024-09,Bute,6650,Retail,Beans,Beans,2024-09-15,KG,175.0,175.0
+2024-09,Bute,6650,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,100.0,100.0
+2024-09,Charidende,10443,Retail,Beans,Beans,2024-09-15,KG,151.0,151.0
+2024-09,Charidende,10443,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,100.0,100.0
+2024-09,Dadaab town,3243,Retail,Beans,Beans,2024-09-15,KG,174.0,174.0
+2024-09,Dadaab town,3243,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,115.0,115.0
+2024-09,Dagahaley (Daadab),3252,Retail,Beans,Beans,2024-09-15,KG,128.0,128.0
+2024-09,Dagahaley (Daadab),3252,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,85.0,85.0
+2024-09,Dambala Fachana,10407,Retail,Beans,Beans,2024-09-15,KG,120.0,120.0
+2024-09,Dambala Fachana,10407,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,90.0,90.0
+2024-09,Dertu,10358,Retail,Beans,Beans,2024-09-15,KG,170.0,170.0
+2024-09,Eldas,6645,Retail,Beans,Beans,2024-09-15,KG,188.0,188.0
+2024-09,Eldas,6645,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,100.0,100.0
+2024-09,Eldoret town (Uasin Gishu),185,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-09-15,50 KG,2900.0,58.0
+2024-09,Elelea,10459,Retail,Beans,Beans,2024-09-15,KG,160.0,160.0
+2024-09,Elelea,10459,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,110.0,110.0
+2024-09,Eliye Centre,10458,Retail,Beans,Beans,2024-09-15,KG,130.0,130.0
+2024-09,Ethiopia (Kakuma),3253,Retail,Beans,Beans,2024-09-15,KG,127.0,127.0
+2024-09,Ethiopia (Kakuma),3253,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,70.0,70.0
+2024-09,Garbatulla,10384,Retail,Beans,Beans,2024-09-15,KG,150.0,150.0
+2024-09,Garbatulla,10384,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,73.0,73.0
+2024-09,Garsen,10448,Retail,Beans,Beans,2024-09-15,KG,150.5,150.5
+2024-09,Garsen,10448,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,86.5,86.5
+2024-09,Griftu,6644,Retail,Beans,Beans,2024-09-15,KG,130.0,130.0
+2024-09,Griftu,6644,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,70.0,70.0
+2024-09,Habaswein,6651,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,80.0,80.0
+2024-09,Hadado,6656,Retail,Beans,Beans,2024-09-15,KG,173.0,173.0
+2024-09,Hadado,6656,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,78.0,78.0
+2024-09,Hagadera (Daadab),3254,Retail,Beans,Beans,2024-09-15,KG,124.0,124.0
+2024-09,Hagadera (Daadab),3254,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,58.0,58.0
+2024-09,Hola town,3359,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,80.0,80.0
+2024-09,HongKong (Kakuma),3250,Retail,Beans,Beans,2024-09-15,KG,167.0,167.0
+2024-09,HongKong (Kakuma),3250,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,57.0,57.0
+2024-09,IFO (Daadab),3255,Retail,Beans,Beans,2024-09-15,KG,140.0,140.0
+2024-09,IFO (Daadab),3255,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,52.0,52.0
+2024-09,Isiolo town,3262,Retail,Beans,Beans,2024-09-15,KG,110.0,110.0
+2024-09,Jarajara,10352,Retail,Beans,Beans,2024-09-15,KG,170.0,170.0
+2024-09,Jarajara,10352,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,107.0,107.0
+2024-09,Kaeris,10464,Retail,Beans,Beans,2024-09-15,KG,180.0,180.0
+2024-09,Kaikor,6890,Retail,Beans,Beans,2024-09-15,KG,120.0,120.0
+2024-09,Kaikor,6890,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,91.5,91.5
+2024-09,Kakuma 2,3248,Retail,Beans,Beans,2024-09-15,KG,140.0,140.0
+2024-09,Kakuma 2,3248,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,53.0,53.0
+2024-09,Kakuma 3,3251,Retail,Beans,Beans,2024-09-15,KG,136.0,136.0
+2024-09,Kakuma 4,3249,Retail,Beans,Beans,2024-09-15,KG,150.0,150.0
+2024-09,Kakuma 4,3249,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,50.0,50.0
+2024-09,Kakuma town,3256,Retail,Beans,Beans,2024-09-15,KG,126.0,126.0
+2024-09,Kakuma town,3256,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,58.0,58.0
+2024-09,Kalemgorok,10465,Retail,Beans,Beans,2024-09-15,KG,145.0,145.0
+2024-09,Kalemgorok,10465,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,75.0,75.0
+2024-09,Kalemunyang,6895,Retail,Beans,Beans,2024-09-15,KG,174.0,174.0
+2024-09,Kalemunyang,6895,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,87.0,87.0
+2024-09,Kaleng,6887,Retail,Beans,Beans,2024-09-15,KG,141.0,141.0
+2024-09,Kaleng,6887,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,98.0,98.0
+2024-09,Kalobeyei (Village 1),3244,Retail,Beans,Beans,2024-09-15,KG,130.0,130.0
+2024-09,Kalobeyei (Village 2),3246,Retail,Beans,Beans,2024-09-15,KG,117.0,117.0
+2024-09,Kalobeyei (Village 2),3246,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,50.0,50.0
+2024-09,Kalobeyei (Village 3),3247,Retail,Beans,Beans,2024-09-15,KG,113.0,113.0
+2024-09,Kalobeyei (Village 3),3247,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,33.0,33.0
+2024-09,Kalobeyei town,6109,Retail,Beans,Beans,2024-09-15,KG,135.0,135.0
+2024-09,Kalokol,3258,Retail,Beans,Beans,2024-09-15,KG,155.0,155.0
+2024-09,Kang'akipur,10466,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,100.0,100.0
+2024-09,Kargi,6225,Retail,Beans,Beans,2024-09-15,KG,107.0,107.0
+2024-09,Kasuroi,10467,Retail,Beans,Beans,2024-09-15,KG,166.0,166.0
+2024-09,Kasuroi,10467,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,83.0,83.0
+2024-09,Kataboi,10468,Retail,Beans,Beans,2024-09-15,KG,141.0,141.0
+2024-09,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2024-09-15,90 KG,3150.0,35.0
+2024-09,Katilia,6898,Retail,Beans,Beans,2024-09-15,KG,144.0,144.0
+2024-09,Katilia,6898,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,110.0,110.0
+2024-09,Kibish,6904,Retail,Beans,Beans,2024-09-15,KG,113.0,113.0
+2024-09,Kipini,10450,Retail,Beans,Beans,2024-09-15,KG,117.0,117.0
+2024-09,Kipini,10450,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,53.0,53.0
+2024-09,Kipsing CENTER,10376,Retail,Beans,Beans,2024-09-15,KG,120.0,120.0
+2024-09,Kipsing CENTER,10376,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,53.0,53.0
+2024-09,Kokuro,10469,Retail,Beans,Beans,2024-09-15,KG,150.0,150.0
+2024-09,Kokuro,10469,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,100.0,100.0
+2024-09,Korr,6224,Retail,Beans,Beans,2024-09-15,KG,157.0,157.0
+2024-09,Korr,6224,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,77.0,77.0
+2024-09,Kotile,10365,Retail,Beans,Beans,2024-09-15,KG,143.0,143.0
+2024-09,Kulamawe,10382,Retail,Beans,Beans,2024-09-15,KG,100.0,100.0
+2024-09,Lagbogol,6655,Retail,Beans,Beans,2024-09-15,KG,180.0,180.0
+2024-09,Lagbogol,6655,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,87.0,87.0
+2024-09,Laisamis Town,6218,Retail,Beans,Beans,2024-09-15,KG,133.0,133.0
+2024-09,Laisamis Town,6218,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,80.0,80.0
+2024-09,Letea,6903,Retail,Beans,Beans,2024-09-15,KG,170.0,170.0
+2024-09,Letea,6903,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,80.0,80.0
+2024-09,Lodungokwe,10423,Retail,Beans,Beans,2024-09-15,KG,143.0,143.0
+2024-09,Lodungokwe,10423,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,50.0,50.0
+2024-09,Lodwar town,3360,Retail,Beans,Beans,2024-09-15,KG,119.0,119.0
+2024-09,Lodwar town,3360,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,70.0,70.0
+2024-09,Lokapel,10490,Retail,Beans,Beans,2024-09-15,KG,158.0,158.0
+2024-09,Lokapel,10490,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,74.0,74.0
+2024-09,Lokichar (Turkana),5894,Retail,Beans,Beans,2024-09-15,KG,120.0,120.0
+2024-09,Lokichoggio,6891,Retail,Beans,Beans,2024-09-15,KG,118.0,118.0
+2024-09,Lokichoggio,6891,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,87.0,87.0
+2024-09,Lokiriama,6893,Retail,Beans,Beans,2024-09-15,KG,120.0,120.0
+2024-09,Lokiriama,6893,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,103.0,103.0
+2024-09,Lokitaung,6902,Retail,Beans,Beans,2024-09-15,KG,100.0,100.0
+2024-09,Lokitaung,6902,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,75.0,75.0
+2024-09,Lokori,6897,Retail,Beans,Beans,2024-09-15,KG,150.0,150.0
+2024-09,Lokori,6897,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,105.0,105.0
+2024-09,Lokwii,10491,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,80.0,80.0
+2024-09,Lolkuniyani,4531,Retail,Beans,Beans,2024-09-15,KG,130.0,130.0
+2024-09,Lolupe,10492,Retail,Beans,Beans,2024-09-15,KG,130.0,130.0
+2024-09,Lolupe,10492,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,87.0,87.0
+2024-09,Lopur,10493,Retail,Beans,Beans,2024-09-15,KG,178.0,178.0
+2024-09,Lopur,10493,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,104.0,104.0
+2024-09,Lorengipi,10452,Retail,Beans,Beans,2024-09-15,KG,110.0,110.0
+2024-09,Lotubae,10494,Retail,Beans,Beans,2024-09-15,KG,120.0,120.0
+2024-09,Lotubae,10494,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,120.0,120.0
+2024-09,Loturerei,10456,Retail,Beans,Beans,2024-09-15,KG,124.0,124.0
+2024-09,Lowarengak,6888,Retail,Beans,Beans,2024-09-15,KG,157.0,157.0
+2024-09,Lowarengak,6888,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,65.0,65.0
+2024-09,Loyangalani,6226,Retail,Beans,Beans,2024-09-15,KG,160.0,160.0
+2024-09,Loyangalani,6226,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,60.0,60.0
+2024-09,Lpus,4525,Retail,Beans,Beans,2024-09-15,KG,150.0,150.0
+2024-09,Maikona,6219,Retail,Beans,Beans,2024-09-15,KG,100.0,100.0
+2024-09,Maikona,6219,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,63.0,63.0
+2024-09,Makere,10445,Retail,Beans,Beans,2024-09-15,KG,154.0,154.0
+2024-09,Makere,10445,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,77.0,77.0
+2024-09,Malka GALLA,10377,Retail,Beans,Beans,2024-09-15,KG,182.0,182.0
+2024-09,Malka GALLA,10377,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,110.0,110.0
+2024-09,Malkadaka,10386,Retail,Beans,Beans,2024-09-15,KG,155.0,155.0
+2024-09,Mandera,189,Retail,Beans,Beans,2024-09-15,KG,120.0,120.0
+2024-09,Maralal,4533,Retail,Beans,Beans,2024-09-15,KG,124.0,124.0
+2024-09,Marsabit,190,Retail,Beans,Beans,2024-09-15,KG,140.0,140.0
+2024-09,Marsabit,190,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,87.0,87.0
+2024-09,Masikita,10430,Retail,Beans,Beans,2024-09-15,KG,160.0,160.0
+2024-09,Mathaxgesi,10356,Retail,Beans,Beans,2024-09-15,KG,190.0,190.0
+2024-09,Merti CENTER,10378,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,80.0,80.0
+2024-09,Minjila,10449,Retail,Beans,Beans,2024-09-15,KG,153.0,153.0
+2024-09,Minjila,10449,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,80.0,80.0
+2024-09,Modogashe,10371,Retail,Beans,Beans,2024-09-15,KG,172.0,172.0
+2024-09,Modogashe,10371,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,103.0,103.0
+2024-09,Mogadishu (Kakuma),3245,Retail,Beans,Beans,2024-09-15,KG,157.0,157.0
+2024-09,Mogadishu (Kakuma),3245,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,53.0,53.0
+2024-09,Morulem,10495,Retail,Beans,Beans,2024-09-15,KG,170.0,170.0
+2024-09,Moyale town,3269,Retail,Beans,Beans,2024-09-15,KG,93.0,93.0
+2024-09,Moyale town,3269,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,70.0,70.0
+2024-09,Naakalei,6899,Retail,Beans,Beans,2024-09-15,KG,148.0,148.0
+2024-09,Nachola,10431,Retail,Beans,Beans,2024-09-15,KG,124.0,124.0
+2024-09,Nachola,10431,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,52.0,52.0
+2024-09,Naduat,10496,Retail,Beans,Beans,2024-09-15,KG,200.0,200.0
+2024-09,Naduat,10496,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,90.0,90.0
+2024-09,Nakinomet,10497,Retail,Beans,Beans,2024-09-15,KG,126.0,126.0
+2024-09,Nakinomet,10497,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,105.0,105.0
+2024-09,Nakukulas,6896,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,76.0,76.0
+2024-09,Namoruputh,10453,Retail,Beans,Beans,2024-09-15,KG,148.0,148.0
+2024-09,Nanigi,10361,Retail,Beans,Beans,2024-09-15,KG,167.0,167.0
+2024-09,Napak,10498,Retail,Beans,Beans,2024-09-15,KG,152.0,152.0
+2024-09,Ngurunit,10402,Retail,Beans,Beans,2024-09-15,KG,140.0,140.0
+2024-09,North Horr,6222,Retail,Beans,Beans,2024-09-15,KG,113.0,113.0
+2024-09,North Horr,6222,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,50.0,50.0
+2024-09,Oldonyiro,10380,Retail,Beans,Beans,2024-09-15,KG,114.0,114.0
+2024-09,Saka Town,10353,Retail,Beans,Beans,2024-09-15,KG,140.0,140.0
+2024-09,Saka Town,10353,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,100.0,100.0
+2024-09,Saretho,10357,Retail,Beans,Beans,2024-09-15,KG,174.0,174.0
+2024-09,Shanta Abak,10369,Retail,Beans,Beans,2024-09-15,KG,163.0,163.0
+2024-09,Shanta Abak,10369,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,110.0,110.0
+2024-09,Simale,10425,Retail,Beans,Beans,2024-09-15,KG,160.0,160.0
+2024-09,Tarasaa,10451,Retail,Beans,Beans,2024-09-15,KG,126.0,126.0
+2024-09,Tarbaj,6647,Retail,Beans,Beans,2024-09-15,KG,145.0,145.0
+2024-09,Todonyang,10499,Retail,Beans,Beans,2024-09-15,KG,123.0,123.0
+2024-09,Urum,10455,Retail,Beans,Beans,2024-09-15,KG,132.0,132.0
+2024-09,Urum,10455,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,80.0,80.0
+2024-09,Wakulima (Nairobi),5698,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-09-15,50 KG,2051.0,41.02
+2024-09,Walda,10406,Retail,Beans,Beans,2024-09-15,KG,101.0,101.0
+2024-09,Waldena,10446,Retail,Beans,Beans,2024-09-15,KG,159.0,159.0
+2024-09,Waldena,10446,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,70.0,70.0
+2024-09,Wamba,4536,Retail,Beans,Beans,2024-09-15,KG,120.0,120.0
+2024-09,Warankara,10395,Retail,Beans,Beans,2024-09-15,KG,200.0,200.0
+2024-09,Warankara,10395,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,80.0,80.0
+2024-09,Wayu,10447,Retail,Beans,Beans,2024-09-15,KG,184.0,184.0
+2024-09,Wayu,10447,Retail,Maize,"Maize (white, dry)",2024-09-15,KG,100.0,100.0
+2024-10,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2024-10-15,90 KG,3375.0,37.5
+2024-10,Wakulima (Nairobi),5698,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-10-15,50 KG,1944.5,38.89
+2024-12,Kangemi (Nairobi),4626,Wholesale,Maize,"Maize (white, dry)",2024-12-15,90 KG,3950.1,43.89
+2024-12,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2024-12-15,90 KG,3600.0,40.0
+2024-12,Kibuye (Kisumu),5671,Wholesale,Maize,"Maize (white, dry)",2024-12-15,90 KG,3899.7,43.33
+2024-12,Kibuye (Kisumu),5671,Wholesale,Potatoes,"Potatoes (Irish, white)",2024-12-15,50 KG,3940.0,78.8
+2025-01,Kangemi (Nairobi),4626,Wholesale,Maize,"Maize (white, dry)",2025-01-15,90 KG,3960.0,44.0
+2025-01,Kibuye (Kisumu),5671,Wholesale,Maize,"Maize (white, dry)",2025-01-15,90 KG,4416.3,49.07
+2025-01,Kibuye (Kisumu),5671,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-01-15,50 KG,4000.0,80.0
+2025-02,Kangemi (Nairobi),4626,Wholesale,Maize,"Maize (white, dry)",2025-02-15,90 KG,4260.24,47.336
+2025-02,Kangemi (Nairobi),4626,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-02-15,50 KG,3192.86,63.8572
+2025-03,Bangale,10438,Retail,Beans,Beans,2025-03-15,KG,147.0,147.0
+2025-03,Banissa,10398,Retail,Maize,"Maize (white, dry)",2025-03-15,KG,150.0,150.0
+2025-03,Bura,10442,Retail,Beans,Beans,2025-03-15,KG,161.0,161.0
+2025-03,Charidende,10443,Retail,Maize,"Maize (white, dry)",2025-03-15,KG,70.0,70.0
+2025-03,Dadaab town,3243,Retail,Beans,Beans,2025-03-15,KG,110.0,110.0
+2025-03,Dagahaley (Daadab),3252,Retail,Beans,Beans,2025-03-15,KG,138.0,138.0
+2025-03,Eliye Centre,10458,Retail,Maize,"Maize (white, dry)",2025-03-15,KG,145.0,145.0
+2025-03,Garsen,10448,Retail,Beans,Beans,2025-03-15,KG,161.5,161.5
+2025-03,Griftu,6644,Retail,Beans,Beans,2025-03-15,KG,133.0,133.0
+2025-03,Griftu,6644,Retail,Maize,"Maize (white, dry)",2025-03-15,KG,65.0,65.0
+2025-03,Hagadera (Daadab),3254,Retail,Beans,Beans,2025-03-15,KG,132.0,132.0
+2025-03,Hola town,3359,Retail,Beans,Beans,2025-03-15,KG,154.0,154.0
+2025-03,Hola town,3359,Retail,Maize,"Maize (white, dry)",2025-03-15,KG,54.0,54.0
+2025-03,HongKong (Kakuma),3250,Retail,Beans,Beans,2025-03-15,KG,148.0,148.0
+2025-03,IFO (Daadab),3255,Retail,Beans,Beans,2025-03-15,KG,120.0,120.0
+2025-03,IFO (Daadab),3255,Retail,Maize,"Maize (white, dry)",2025-03-15,KG,100.0,100.0
+2025-03,Kakuma 2,3248,Retail,Maize,"Maize (white, dry)",2025-03-15,KG,69.0,69.0
+2025-03,Kakuma 3,3251,Retail,Beans,Beans,2025-03-15,KG,137.0,137.0
+2025-03,Kakuma 4,3249,Retail,Beans,Beans,2025-03-15,KG,150.0,150.0
+2025-03,Kakuma 4,3249,Retail,Maize,"Maize (white, dry)",2025-03-15,KG,60.0,60.0
+2025-03,Kalobeyei (Village 1),3244,Retail,Beans,Beans,2025-03-15,KG,120.0,120.0
+2025-03,Kalobeyei (Village 2),3246,Retail,Maize,"Maize (white, dry)",2025-03-15,KG,73.0,73.0
+2025-03,Kalobeyei (Village 3),3247,Retail,Beans,Beans,2025-03-15,KG,123.0,123.0
+2025-03,Kalokol,3258,Retail,Beans,Beans,2025-03-15,KG,209.0,209.0
+2025-03,Kalokol,3258,Retail,Maize,"Maize (white, dry)",2025-03-15,KG,133.0,133.0
+2025-03,Kangemi (Nairobi),4626,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-03-15,50 KG,2000.0,40.0
+2025-03,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2025-03-15,90 KG,4500.0,50.0
+2025-03,Kibuye (Kisumu),5671,Wholesale,Maize,"Maize (white, dry)",2025-03-15,90 KG,4400.1,48.89
+2025-03,Kibuye (Kisumu),5671,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-03-15,50 KG,4200.0,84.0
+2025-03,Kiliwaheri,10399,Retail,Beans,Beans,2025-03-15,KG,200.0,200.0
+2025-03,Kiliwaheri,10399,Retail,Maize,"Maize (white, dry)",2025-03-15,KG,80.0,80.0
+2025-03,Kipini,10450,Retail,Beans,Beans,2025-03-15,KG,140.0,140.0
+2025-03,Kipini,10450,Retail,Maize,"Maize (white, dry)",2025-03-15,KG,120.0,120.0
+2025-03,Lororo Centre,10503,Retail,Beans,Beans,2025-03-15,KG,145.0,145.0
+2025-03,Lororo Centre,10503,Retail,Maize,"Maize (white, dry)",2025-03-15,KG,53.0,53.0
+2025-03,Lowarengak,6888,Retail,Beans,Beans,2025-03-15,KG,197.0,197.0
+2025-03,Makere,10445,Retail,Beans,Beans,2025-03-15,KG,140.0,140.0
+2025-03,Minjila,10449,Retail,Beans,Beans,2025-03-15,KG,164.0,164.0
+2025-03,Mogadishu (Kakuma),3245,Retail,Beans,Beans,2025-03-15,KG,148.0,148.0
+2025-03,Moyale town,3269,Retail,Beans,Beans,2025-03-15,KG,125.0,125.0
+2025-03,North Horr,6222,Retail,Beans,Beans,2025-03-15,KG,120.0,120.0
+2025-03,North Horr,6222,Retail,Maize,"Maize (white, dry)",2025-03-15,KG,60.0,60.0
+2025-03,Tarbaj,6647,Retail,Beans,Beans,2025-03-15,KG,160.0,160.0
+2025-03,Wayu,10447,Retail,Maize,"Maize (white, dry)",2025-03-15,KG,75.0,75.0
+2025-04,Eldoret town (Uasin Gishu),185,Wholesale,Maize,"Maize (white, dry)",2025-04-15,90 KG,4275.0,47.5
+2025-04,Kibuye (Kisumu),5671,Wholesale,Maize,"Maize (white, dry)",2025-04-15,90 KG,4500.0,50.0
+2025-04,Kibuye (Kisumu),5671,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-04-15,50 KG,4675.0,93.5
+2025-05,Eldoret town (Uasin Gishu),185,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-05-15,50 KG,2208.5,44.17
+2025-05,Kangemi (Nairobi),4626,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-05-15,50 KG,2750.0,55.0
+2025-05,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2025-05-15,90 KG,4860.0,54.0
+2025-05,Kibuye (Kisumu),5671,Wholesale,Maize,"Maize (white, dry)",2025-05-15,90 KG,5499.9,61.11
+2025-05,Kibuye (Kisumu),5671,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-05-15,50 KG,4850.0,97.0
+2025-05,Wakulima (Nairobi),5698,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-05-15,50 KG,1941.0,38.82
+2025-06,Banissa,10398,Retail,Beans,Beans,2025-06-15,KG,190.0,190.0
+2025-06,Banissa,10398,Retail,Maize,"Maize (white, dry)",2025-06-15,KG,100.0,100.0
+2025-06,Dagahaley (Daadab),3252,Retail,Beans,Beans,2025-06-15,KG,138.0,138.0
+2025-06,Dagahaley (Daadab),3252,Retail,Maize,"Maize (white, dry)",2025-06-15,KG,68.0,68.0
+2025-06,Eliye Centre,10458,Retail,Beans,Beans,2025-06-15,KG,125.0,125.0
+2025-06,Eliye Centre,10458,Retail,Maize,"Maize (white, dry)",2025-06-15,KG,100.0,100.0
+2025-06,Hagadera (Daadab),3254,Retail,Maize,"Maize (white, dry)",2025-06-15,KG,58.0,58.0
+2025-06,HongKong (Kakuma),3250,Retail,Beans,Beans,2025-06-15,KG,157.0,157.0
+2025-06,IFO (Daadab),3255,Retail,Maize,"Maize (white, dry)",2025-06-15,KG,63.0,63.0
+2025-06,Kakuma 2,3248,Retail,Beans,Beans,2025-06-15,KG,140.0,140.0
+2025-06,Kakuma 2,3248,Retail,Maize,"Maize (white, dry)",2025-06-15,KG,62.0,62.0
+2025-06,Kakuma 3,3251,Retail,Beans,Beans,2025-06-15,KG,147.0,147.0
+2025-06,Kakuma 3,3251,Retail,Maize,"Maize (white, dry)",2025-06-15,KG,75.0,75.0
+2025-06,Kakuma 4,3249,Retail,Beans,Beans,2025-06-15,KG,147.0,147.0
+2025-06,Kakuma 4,3249,Retail,Maize,"Maize (white, dry)",2025-06-15,KG,68.0,68.0
+2025-06,Kalobeyei (Village 1),3244,Retail,Beans,Beans,2025-06-15,KG,117.0,117.0
+2025-06,Kalobeyei (Village 1),3244,Retail,Maize,"Maize (white, dry)",2025-06-15,KG,60.0,60.0
+2025-06,Kalobeyei (Village 2),3246,Retail,Beans,Beans,2025-06-15,KG,120.0,120.0
+2025-06,Kalobeyei (Village 2),3246,Retail,Maize,"Maize (white, dry)",2025-06-15,KG,73.0,73.0
+2025-06,Kalobeyei (Village 3),3247,Retail,Beans,Beans,2025-06-15,KG,120.0,120.0
+2025-06,Kalokol,3258,Retail,Beans,Beans,2025-06-15,KG,138.0,138.0
+2025-06,Kalokol,3258,Retail,Maize,"Maize (white, dry)",2025-06-15,KG,106.0,106.0
+2025-06,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2025-06-15,90 KG,4950.0,55.0
+2025-06,Loturerei,10456,Retail,Maize,"Maize (white, dry)",2025-06-15,KG,93.0,93.0
+2025-06,Mandera town,3357,Retail,Beans,Beans,2025-06-15,KG,250.0,250.0
+2025-06,Mandera town,3357,Retail,Maize,"Maize (white, dry)",2025-06-15,KG,120.0,120.0
+2025-06,Merti CENTER,10378,Retail,Maize,"Maize (white, dry)",2025-06-15,KG,116.0,116.0
+2025-06,Mogadishu (Kakuma),3245,Retail,Maize,"Maize (white, dry)",2025-06-15,KG,70.0,70.0
+2025-06,Rhamu,3266,Retail,Beans,Beans,2025-06-15,KG,193.0,193.0
+2025-07,Kangemi (Nairobi),4626,Wholesale,Maize,"Maize (white, dry)",2025-07-15,90 KG,4749.75,52.775
+2025-07,Kibuye (Kisumu),5671,Wholesale,Maize,"Maize (white, dry)",2025-07-15,90 KG,5300.1,58.89
+2025-07,Kibuye (Kisumu),5671,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-07-15,50 KG,3375.0,67.5
+2025-08,Kangemi (Nairobi),4626,Wholesale,Maize,"Maize (white, dry)",2025-08-15,90 KG,4400.1,48.89
+2025-08,Kibuye (Kisumu),5671,Wholesale,Maize,"Maize (white, dry)",2025-08-15,90 KG,5200.2,57.78
+2025-09,Dagahaley (Daadab),3252,Retail,Beans,Beans,2025-09-15,KG,121.0,121.0
+2025-09,Eldas,6645,Retail,Beans,Beans,2025-09-15,KG,150.0,150.0
+2025-09,Ethiopia (Kakuma),3253,Retail,Beans,Beans,2025-09-15,KG,150.0,150.0
+2025-09,Ethiopia (Kakuma),3253,Retail,Maize,"Maize (white, dry)",2025-09-15,KG,77.0,77.0
+2025-09,Griftu,6644,Retail,Beans,Beans,2025-09-15,KG,157.0,157.0
+2025-09,Hagadera (Daadab),3254,Retail,Beans,Beans,2025-09-15,KG,114.0,114.0
+2025-09,Hagadera (Daadab),3254,Retail,Maize,"Maize (white, dry)",2025-09-15,KG,63.0,63.0
+2025-09,Hola town,3359,Retail,Beans,Beans,2025-09-15,KG,180.0,180.0
+2025-09,IFO (Daadab),3255,Retail,Beans,Beans,2025-09-15,KG,120.0,120.0
+2025-09,IFO (Daadab),3255,Retail,Maize,"Maize (white, dry)",2025-09-15,KG,61.0,61.0
+2025-09,Kaikor,6890,Retail,Beans,Beans,2025-09-15,KG,140.0,140.0
+2025-09,Kaikor,6890,Retail,Maize,"Maize (white, dry)",2025-09-15,KG,140.0,140.0
+2025-09,Kakuma 2,3248,Retail,Beans,Beans,2025-09-15,KG,122.0,122.0
+2025-09,Kakuma 2,3248,Retail,Maize,"Maize (white, dry)",2025-09-15,KG,70.0,70.0
+2025-09,Kakuma 3,3251,Retail,Beans,Beans,2025-09-15,KG,143.0,143.0
+2025-09,Kakuma 4,3249,Retail,Beans,Beans,2025-09-15,KG,130.0,130.0
+2025-09,Kaleng,6887,Retail,Beans,Beans,2025-09-15,KG,126.0,126.0
+2025-09,Kalobeyei (Village 1),3244,Retail,Beans,Beans,2025-09-15,KG,124.0,124.0
+2025-09,Kalobeyei (Village 1),3244,Retail,Maize,"Maize (white, dry)",2025-09-15,KG,55.0,55.0
+2025-09,Kalobeyei (Village 2),3246,Retail,Beans,Beans,2025-09-15,KG,120.0,120.0
+2025-09,Kalobeyei (Village 2),3246,Retail,Maize,"Maize (white, dry)",2025-09-15,KG,50.0,50.0
+2025-09,Kalobeyei (Village 3),3247,Retail,Beans,Beans,2025-09-15,KG,107.0,107.0
+2025-09,Kalobeyei (Village 3),3247,Retail,Maize,"Maize (white, dry)",2025-09-15,KG,62.0,62.0
+2025-09,Kathonzweni (Makueni),5666,Wholesale,Maize,"Maize (white, dry)",2025-09-15,90 KG,4500.0,50.0
+2025-09,Katilia,6898,Retail,Beans,Beans,2025-09-15,KG,164.0,164.0
+2025-09,Kibish,6904,Retail,Beans,Beans,2025-09-15,KG,141.0,141.0
+2025-09,Kibish,6904,Retail,Maize,"Maize (white, dry)",2025-09-15,KG,84.0,84.0
+2025-09,Kibuye (Kisumu),5671,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-09-15,50 KG,3500.0,70.0
+2025-09,Letea,6903,Retail,Maize,"Maize (white, dry)",2025-09-15,KG,100.0,100.0
+2025-09,Lokori,6897,Retail,Beans,Beans,2025-09-15,KG,151.0,151.0
+2025-09,Lokori,6897,Retail,Maize,"Maize (white, dry)",2025-09-15,KG,91.0,91.0
+2025-09,Loosuk,4532,Retail,Beans,Beans,2025-09-15,KG,150.0,150.0
+2025-09,Lorugum,6894,Retail,Beans,Beans,2025-09-15,KG,150.0,150.0
+2025-09,Lorugum,6894,Retail,Maize,"Maize (white, dry)",2025-09-15,KG,150.0,150.0
+2025-09,Mandera,189,Retail,Beans,Beans,2025-09-15,KG,150.0,150.0
+2025-09,Mandera,189,Retail,Maize,"Maize (white, dry)",2025-09-15,KG,117.0,117.0
+2025-09,Mandera town,3357,Retail,Beans,Beans,2025-09-15,KG,175.0,175.0
+2025-09,Rhamu,3266,Retail,Beans,Beans,2025-09-15,KG,138.0,138.0
+2025-09,Suguta,4535,Retail,Beans,Beans,2025-09-15,KG,200.0,200.0
+2025-10,Kangemi (Nairobi),4626,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-10-15,50 KG,2625.0,52.5
+2025-11,Kibuye (Kisumu),5671,Wholesale,Maize,"Maize (white, dry)",2025-11-15,90 KG,4000.0,44.44444444444444444444444444
+2025-11,Kibuye (Kisumu),5671,Wholesale,Potatoes,"Potatoes (Irish, white)",2025-11-15,50 KG,4300.0,86.0
+2025-12,Banissa,10398,Retail,Beans,Beans,2025-12-15,KG,200.0,200.0
+2025-12,Dagahaley (Daadab),3252,Retail,Beans,Beans,2025-12-15,KG,110.0,110.0
+2025-12,Dagahaley (Daadab),3252,Retail,Maize,"Maize (white, dry)",2025-12-15,KG,60.0,60.0
+2025-12,El Wak,3263,Retail,Beans,Beans,2025-12-15,KG,150.0,150.0
+2025-12,El Wak,3263,Retail,Maize,"Maize (white, dry)",2025-12-15,KG,80.0,80.0
+2025-12,Ethiopia (Kakuma),3253,Retail,Beans,Beans,2025-12-15,KG,150.0,150.0
+2025-12,Ethiopia (Kakuma),3253,Retail,Maize,"Maize (white, dry)",2025-12-15,KG,75.0,75.0
+2025-12,Griftu,6644,Retail,Beans,Beans,2025-12-15,KG,140.0,140.0
+2025-12,Griftu,6644,Retail,Maize,"Maize (white, dry)",2025-12-15,KG,60.0,60.0
+2025-12,Hadado,6656,Retail,Beans,Beans,2025-12-15,KG,150.0,150.0
+2025-12,Hadado,6656,Retail,Maize,"Maize (white, dry)",2025-12-15,KG,90.0,90.0
+2025-12,Hagadera (Daadab),3254,Retail,Beans,Beans,2025-12-15,KG,116.0,116.0
+2025-12,HongKong (Kakuma),3250,Retail,Beans,Beans,2025-12-15,KG,130.0,130.0
+2025-12,HongKong (Kakuma),3250,Retail,Maize,"Maize (white, dry)",2025-12-15,KG,58.0,58.0
+2025-12,IFO (Daadab),3255,Retail,Beans,Beans,2025-12-15,KG,100.0,100.0
+2025-12,Isiolo town,3262,Retail,Beans,Beans,2025-12-15,KG,135.0,135.0
+2025-12,Kakuma 2,3248,Retail,Beans,Beans,2025-12-15,KG,120.0,120.0
+2025-12,Kakuma 2,3248,Retail,Maize,"Maize (white, dry)",2025-12-15,KG,63.0,63.0
+2025-12,Kakuma 3,3251,Retail,Beans,Beans,2025-12-15,KG,120.0,120.0
+2025-12,Kakuma 4,3249,Retail,Beans,Beans,2025-12-15,KG,133.0,133.0
+2025-12,Kakuma 4,3249,Retail,Maize,"Maize (white, dry)",2025-12-15,KG,67.0,67.0
+2025-12,Kakuma town,3256,Retail,Beans,Beans,2025-12-15,KG,113.0,113.0
+2025-12,Kakuma town,3256,Retail,Maize,"Maize (white, dry)",2025-12-15,KG,60.0,60.0
+2025-12,Kalobeyei (Village 1),3244,Retail,Beans,Beans,2025-12-15,KG,100.0,100.0
+2025-12,Kalobeyei (Village 1),3244,Retail,Maize,"Maize (white, dry)",2025-12-15,KG,53.0,53.0
+2025-12,Kalobeyei (Village 2),3246,Retail,Beans,Beans,2025-12-15,KG,100.0,100.0
+2025-12,Kalobeyei (Village 2),3246,Retail,Maize,"Maize (white, dry)",2025-12-15,KG,53.0,53.0
+2025-12,Kalobeyei (Village 3),3247,Retail,Beans,Beans,2025-12-15,KG,107.0,107.0
+2025-12,Kalobeyei (Village 3),3247,Retail,Maize,"Maize (white, dry)",2025-12-15,KG,60.0,60.0
+2025-12,Mandera,189,Retail,Beans,Beans,2025-12-15,KG,200.0,200.0
+2025-12,Mandera,189,Retail,Maize,"Maize (white, dry)",2025-12-15,KG,100.0,100.0
+2025-12,Masalani,10366,Retail,Beans,Beans,2025-12-15,KG,125.0,125.0
+2025-12,Masalani,10366,Retail,Maize,"Maize (white, dry)",2025-12-15,KG,95.0,95.0
+2025-12,Merti CENTER,10378,Retail,Beans,Beans,2025-12-15,KG,88.0,88.0
+2025-12,Merti CENTER,10378,Retail,Maize,"Maize (white, dry)",2025-12-15,KG,85.0,85.0
+2025-12,Modogashe,10371,Retail,Beans,Beans,2025-12-15,KG,143.0,143.0
+2025-12,Modogashe,10371,Retail,Maize,"Maize (white, dry)",2025-12-15,KG,77.0,77.0
+2025-12,Moyale town,3269,Retail,Maize,"Maize (white, dry)",2025-12-15,KG,77.0,77.0
+2025-12,Sololo,6229,Retail,Beans,Beans,2025-12-15,KG,107.0,107.0
+2025-12,Takaba (Mandera),3267,Retail,Beans,Beans,2025-12-15,KG,100.0,100.0
+2025-12,Tarbaj,6647,Retail,Beans,Beans,2025-12-15,KG,128.0,128.0
+2025-12,Tarbaj,6647,Retail,Maize,"Maize (white, dry)",2025-12-15,KG,72.0,72.0
+2025-12,Wargadud,10397,Retail,Beans,Beans,2025-12-15,KG,180.0,180.0
+2025-12,Wargadud,10397,Retail,Maize,"Maize (white, dry)",2025-12-15,KG,50.0,50.0
+2026-01,Kibuye (Kisumu),5671,Wholesale,Maize,"Maize (white, dry)",2026-01-15,90 KG,4400.1,48.89
+2026-01,Kibuye (Kisumu),5671,Wholesale,Potatoes,"Potatoes (Irish, white)",2026-01-15,50 KG,4750.0,95.0
+2026-02,Kangemi (Nairobi),4626,Wholesale,Maize,"Maize (white, dry)",2026-02-15,90 KG,4599.9,51.11
+2026-02,Kibuye (Kisumu),5671,Wholesale,Maize,"Maize (white, dry)",2026-02-15,90 KG,5200.2,57.78
+2026-02,Kibuye (Kisumu),5671,Wholesale,Potatoes,"Potatoes (Irish, white)",2026-02-15,50 KG,5750.0,115.0
